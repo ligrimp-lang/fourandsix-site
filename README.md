@@ -12,3 +12,8 @@ listing. A reviewer opens both.
 Plain static HTML, served by GitHub Pages from `main` / root. No build step.
 The canonical policy text lives with the app, in `docs/privacy-policy.md`; keep
 the two in step.
+
+---
+
+© 2026 Rustam Ismailov. All rights reserved. The text and design here are published
+so Apple and users can read them, not as an open-source release.
