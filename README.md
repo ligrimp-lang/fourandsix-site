@@ -1,0 +1,14 @@
+# fourandsix-site
+
+The privacy policy and support pages for **Four & Six Breathing Exercise** (iOS).
+
+Apple requires both to be reachable at public URLs — a privacy policy under
+Guideline 5.1.1(i) even when the app collects nothing, and a support URL on the
+listing. A reviewer opens both.
+
+- Privacy policy — `privacy.html`
+- Support — `support.html`
+
+Plain static HTML, served by GitHub Pages from `main` / root. No build step.
+The canonical policy text lives with the app, in `docs/privacy-policy.md`; keep
+the two in step.
