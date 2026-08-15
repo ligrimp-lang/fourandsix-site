@@ -74,6 +74,32 @@ li { margin-bottom: 0.6rem; }
   font-style: italic;
 }
 
+/* The one thing on the page that is asking for something. Quiet, but unmissable. */
+.cta {
+  margin: 2.75rem 0 0;
+}
+
+.cta a {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--accent);
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+
+.cta a:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.cta-note {
+  margin: 0.9rem 0 0;
+  color: var(--ink-dim);
+  font-size: 0.9rem;
+}
+
 nav {
   margin-top: 2rem;
   font-size: 0.95rem;
